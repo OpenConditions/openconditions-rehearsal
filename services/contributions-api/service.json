@@ -10,8 +10,8 @@
   "documentation": "https://github.com/openconditions/openconditions",
   "quality": "community",
   "container": {
-    "image": "ghcr.io/openconditions/contributions-api",
-    "tag": "0.11.0",
+    "image": "ghcr.io/openconditions/openconditions-rehearsal/contributions-api",
+    "tag": "a-473c812f",
     "expose": [
       4200
     ],
@@ -43,7 +43,7 @@
       "retries": 5,
       "startPeriod": "30s"
     },
-    "digest": "sha256:392dc8ff286b2a1ee2450b24ae7364c463c03ebe63d98a5107f4ddb0e6023a60"
+    "digest": "sha256:0270f1d0fd843e9afa0650265d7475c36667c4427b5d6aab0d5d92580b1f72d8"
   },
   "provides": [
     "openconditions/crowd-reports-api"
